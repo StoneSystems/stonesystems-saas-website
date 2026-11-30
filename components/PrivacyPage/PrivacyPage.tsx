@@ -3,7 +3,7 @@ import classes from './PrivacyPage.module.css';
 import { getPolicyReviewInfo } from '@/lib/policyReview';
 
 export function PrivacyPage() {
-  const review = getPolicyReviewInfo('2026-11-16');
+  const review = getPolicyReviewInfo('2026-11-30');
 
   return (
     <div className={classes.outer}>
@@ -657,9 +657,31 @@ export function PrivacyPage() {
               busy, not their titles, descriptions, or attendees, plus the appointments we create.
             </li>
             <li className={classes.listItem}>
-              <strong>What we never do.</strong> We do not sell this data, share it with third
-              parties, use it for advertising, or use it to train artificial intelligence or machine
-              learning models. Stone Systems staff do not read your calendar events.
+              <strong>Who it is shared with.</strong> Only the service providers that run the App
+              for us — Supabase (database) and Railway (application hosting) — which store and
+              process it on our instructions under written contract. Inside the App, busy times only
+              decide which times can be booked; the appointments are visible to the members of your
+              own business. We do not create aggregated or anonymized data from it.
+            </li>
+            <li className={classes.listItem}>
+              <strong>What we never do.</strong> We do not sell this data, share it with any other
+              third party, use it for advertising, or use it to train artificial intelligence or
+              machine learning models. Stone Systems staff do not read your calendar events.
+            </li>
+            <li className={classes.listItem}>
+              <strong>How we protect it.</strong> It travels only over encrypted connections (TLS).
+              The access Google grants us (the sign-in tokens) is encrypted with AES-256 before it
+              is stored and is never shown to anyone, including Stone Systems staff; the rest is
+              encrypted at rest by our database provider. Only the App&apos;s servers read it.
+            </li>
+            <li className={classes.listItem}>
+              <strong>How long we keep it.</strong> Busy times are kept only while they are
+              upcoming, and deleted a day after they end. When you disconnect, we delete the
+              connection, its stored access and every busy time at once. If you leave a business,
+              your account is deleted, or the business closes its account, the same happens
+              automatically within the hour, and we revoke our access with Google. An account you
+              connect but never confirm in the App is removed after seven days. Appointments booked
+              in the App are the business&apos;s records and stay with it.
             </li>
             <li className={classes.listItem}>
               <strong>Disconnecting.</strong> Disconnect in the App&apos;s calendar settings and we
