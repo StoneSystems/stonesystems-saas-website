@@ -30,8 +30,10 @@ export type BodyKind = 'blog' | 'trades';
  * so new posts use the same two values and old and new posts show up together in Cortana.
  * Service pages: the body link joins its own hero and mid buttons (trades-<slug>-hero / -mid).
  *
- * The names are a placeholder until Cortana's bot confirms which UTM fields it groups by: change
- * them here and only here.
+ * Confirmed with Cortana on 2026-12-01: it keeps source, medium, campaign and content (content is
+ * the "Ad" level), reports group Source > Campaign > Medium > Ad, a tagged Book A Call click wins
+ * over an untagged page view in every model, and two leads already carry utm_source=blog with
+ * the post slug as campaign. If the names ever change, change them here and only here.
  */
 export function bodyBookingUrl(kind: BodyKind, slug: string): string {
   if (kind === 'blog') {
