@@ -17,6 +17,7 @@ import { getServicePagesForPost, getServicePageLinks } from '@/lib/servicePage';
 import { pickRelatedPosts, pickRelatedServicePages, postNeighbours } from '@/lib/relatedPosts';
 import { KeepReading } from '@/components/Blog/KeepReading/KeepReading';
 import { ServicePagesByTrade } from '@/components/ServicePage/ServicePagesByTrade/ServicePagesByTrade';
+import { bodyLinkHref } from '@/lib/site';
 import classes from './post.module.css';
 
 // Containment for the `fill` hero image lives inline so a late or missing stylesheet
@@ -73,31 +74,39 @@ function formatDate(dateStr?: string): string {
   });
 }
 
-const portableTextComponents = {
-  types: {
-    image: ({ value }: any) => {
-      const url = urlFor(value).width(900).url();
-      return (
-        <div className={classes.contentImage}>
-          <Image
-            src={url}
-            alt={value.alt || ''}
-            width={900}
-            height={500}
-            style={{ objectFit: 'cover', borderRadius: 8 }}
-          />
-        </div>
-      );
+/** The body's renderers. The slug tags the Book A Call links inside the post (see bodyLinkHref). */
+function portableTextComponents(slug: string) {
+  return {
+    types: {
+      image: ({ value }: any) => {
+        const url = urlFor(value).width(900).url();
+        return (
+          <div className={classes.contentImage}>
+            <Image
+              src={url}
+              alt={value.alt || ''}
+              width={900}
+              height={500}
+              style={{ objectFit: 'cover', borderRadius: 8 }}
+            />
+          </div>
+        );
+      },
     },
-  },
-  marks: {
-    link: ({ children, value }: any) => (
-      <a href={value.href} target="_blank" rel="noopener noreferrer" className={classes.link}>
-        {children}
-      </a>
-    ),
-  },
-};
+    marks: {
+      link: ({ children, value }: any) => (
+        <a
+          href={bodyLinkHref(value?.href, 'blog', slug)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={classes.link}
+        >
+          {children}
+        </a>
+      ),
+    },
+  };
+}
 
 export default async function BlogPostPage({ params }: PageProps) {
   const post: SanityBlogPost = await client.fetch(SINGLE_POST_QUERY, { slug: params.slug });
@@ -202,7 +211,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           {/* Content */}
           {post.content && (
             <div className={classes.content}>
-              <PortableText value={post.content} components={portableTextComponents} />
+              <PortableText value={post.content} components={portableTextComponents(params.slug)} />
             </div>
           )}
 

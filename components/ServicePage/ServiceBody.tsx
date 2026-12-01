@@ -3,41 +3,44 @@ import { Container, Title, Text, Button } from '@mantine/core';
 import Image from 'next/image';
 import { PortableText } from '@portabletext/react';
 import { urlFor } from '@/lib/sanity';
-import { bookingUrl } from '@/lib/site';
+import { bodyLinkHref, bookingUrl } from '@/lib/site';
 import { SanityServicePage } from '@/lib/servicePage';
 import classes from './ServiceBody.module.css';
 
-const portableTextComponents = {
-  types: {
-    image: ({ value }: any) => (
-      <div className={classes.contentImage}>
-        <Image
-          src={urlFor(value).width(900).url()}
-          alt={value.alt || ''}
-          width={900}
-          height={500}
-          style={{ objectFit: 'cover', borderRadius: 8, width: '100%', height: 'auto' }}
-        />
-      </div>
-    ),
-  },
-  marks: {
-    // A link to this site stays in the tab; a link to a source opens a new one.
-    link: ({ children, value }: any) => {
-      const href: string = value?.href ?? '#';
-      const inside = href.startsWith('/') || href.startsWith('https://stonesystems.io');
-      return inside ? (
-        <a href={href} className={classes.link}>
-          {children}
-        </a>
-      ) : (
-        <a href={href} target="_blank" rel="noopener noreferrer" className={classes.link}>
-          {children}
-        </a>
-      );
+/** The body's renderers. The slug tags the Book A Call links inside the page (see bodyLinkHref). */
+function portableTextComponents(slug: string) {
+  return {
+    types: {
+      image: ({ value }: any) => (
+        <div className={classes.contentImage}>
+          <Image
+            src={urlFor(value).width(900).url()}
+            alt={value.alt || ''}
+            width={900}
+            height={500}
+            style={{ objectFit: 'cover', borderRadius: 8, width: '100%', height: 'auto' }}
+          />
+        </div>
+      ),
     },
-  },
-};
+    marks: {
+      // A link to this site stays in the tab; a link to a source opens a new one.
+      link: ({ children, value }: any) => {
+        const href = bodyLinkHref(value?.href, 'trades', slug);
+        const inside = href.startsWith('/') || href.startsWith('https://stonesystems.io');
+        return inside ? (
+          <a href={href} className={classes.link}>
+            {children}
+          </a>
+        ) : (
+          <a href={href} target="_blank" rel="noopener noreferrer" className={classes.link}>
+            {children}
+          </a>
+        );
+      },
+    },
+  };
+}
 
 /** After this many body sections the page asks for the call once more. */
 const CTA_AFTER_SECTION = 2;
@@ -55,7 +58,7 @@ export function ServiceBody({ page }: { page: SanityServicePage }) {
                 {section.heading}
               </Title>
               <div className={classes.content}>
-                <PortableText value={section.body} components={portableTextComponents} />
+                <PortableText value={section.body} components={portableTextComponents(slug)} />
               </div>
             </section>
 
