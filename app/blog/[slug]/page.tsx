@@ -87,7 +87,7 @@ function portableTextComponents(slug: string) {
               alt={value.alt || ''}
               width={900}
               height={500}
-              style={{ objectFit: 'cover', borderRadius: 8 }}
+              style={{ objectFit: 'cover', borderRadius: 8, width: '100%', height: 'auto' }}
             />
           </div>
         );

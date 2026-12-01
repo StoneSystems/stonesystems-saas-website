@@ -7,7 +7,7 @@ source: "Innovation Strategy"
 ---
 
 
-![Stone Systems](https://cdn.trendhunterstatic.com/phpthumbnails/589/589678/589678_1_800.jpeg)
+![Stone Systems](/images/press/contractor-growth-made-simple.webp)
 
 StoneSystems.io began during a difficult chapter in Kai Stone's life — a period defined by injuries, uncertainty, and the sense that things were moving backward. To get himself unstuck, he started helping a few local builders with simple marketing systems: clean websites, better follow-up, and tools that made it easier for customers to find and trust them. What started as a small project quickly proved itself. Contractors didn't need complex agencies or expensive retainers; they needed practical systems that worked every day, even when they were out on job sites.
 
