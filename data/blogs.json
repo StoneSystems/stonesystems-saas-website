@@ -4,11 +4,11 @@
     "slug": "contractor-growth-made-simple",
     "title": "Contractor Growth Made Simple",
     "excerpt": "Interview with Kai Stone on innovation strategy and contractor marketing.",
-    "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/589/589678/589678_1_800.jpeg",
+    "imageUrl": "/images/press/contractor-growth-made-simple.webp",
     "externalUrl": "https://www.innovationstrategy.com/interview/kai-stone",
     "source": "Innovation Strategy",
     "category": "Press",
-    "author":"Grace Mahas",
+    "author": "Grace Mahas",
     "date": "2025-11-17",
     "featured": true
   },
@@ -44,7 +44,7 @@
     "imageUrl": "https://nyweekly.com/wp-content/uploads/2025/10/Kai-Stone-and-Michael-Vanhoutte-The-Partnership-behind-a-Multi-Million-Dollar-Software-Start-up.jpg",
     "externalUrl": "https://nyweekly.com/entrepreneur/kai-stone-and-michael-vanhoutte-the-partnership-behind-a-multi-million-dollar-software-start-up/",
     "source": "NY Weekly",
-    "author":"Matt Emma",
+    "author": "Matt Emma",
     "category": "Press",
     "date": "2025-10-20",
     "featured": false
@@ -57,7 +57,7 @@
     "imageUrl": "https://ceofficialmag.com/wp-content/uploads/2025/06/Image-Edit.png",
     "externalUrl": "https://ceofficialmag.com/two-bros-one-software-startup-stonesystems/",
     "source": "CEO Official Magazine",
-    "author":"Jordan French",
+    "author": "Jordan French",
     "category": "Press",
     "date": "",
     "featured": false
@@ -79,15 +79,14 @@
     "slug": "kai-stone-reality-tv-mental-toll",
     "title": "Kai Stone on Reality TV and Mental Toll",
     "excerpt": "The Blast interview discussing entrepreneurship and public life.",
-    "imageUrl": "https://media.theblast.com/cdn-cgi/image/width=1024,height=473,fit=crop,quality=90,gravity=auto,sharpen=1,metadata=none,format=auto,onerror=redirect/wp-content/uploads/2026/01/kai-stone-1024x473.jpg",
+    "imageUrl": "/images/press/kai-stone-reality-tv-mental-toll.jpg",
     "externalUrl": "https://theblast.com/758787/kai-stone-pulls-back-curtain-reality-tv-mental-toll/",
     "source": "The Blast",
     "category": "Press",
-    "author":"Kelly Coffey-Behrens",
+    "author": "Kelly Coffey-Behrens",
     "date": "2026-01-03",
     "featured": false
   },
-  
   {
     "id": "9",
     "slug": "kai-stone-unfiltered-approach",
