@@ -125,6 +125,8 @@
 }
 
 .content {
+  /* a pasted URL or a raw markdown link wraps inside the column instead of widening the page */
+  overflow-wrap: anywhere;
   background-color: var(--white);
   border-radius: var(--border-radius-md);
   padding: 2.5rem 3rem;

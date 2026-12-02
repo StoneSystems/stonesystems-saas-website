@@ -83,7 +83,7 @@ export function BlogGrid({ posts, page }: BlogGridProps) {
         >
           <Button
             component={Link}
-            href={pageHref(page - 1)}
+            href={pageHref(Math.max(1, page - 1))}
             variant="default"
             size="sm"
             leftSection={<IconChevronLeft size={16} />}
@@ -107,7 +107,7 @@ export function BlogGrid({ posts, page }: BlogGridProps) {
           </Group>
           <Button
             component={Link}
-            href={pageHref(page + 1)}
+            href={pageHref(Math.min(totalPages, page + 1))}
             variant="default"
             size="sm"
             rightSection={<IconChevronRight size={16} />}

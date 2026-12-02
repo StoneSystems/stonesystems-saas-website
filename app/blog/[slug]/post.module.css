@@ -75,6 +75,8 @@
 }
 
 .content {
+  /* a pasted URL or a raw markdown link wraps inside the column instead of widening the page */
+  overflow-wrap: anywhere;
   font-size: 17px;
   line-height: 1.8;
   color: #333;

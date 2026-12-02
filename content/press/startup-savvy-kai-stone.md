@@ -49,7 +49,7 @@ The biggest pivot point in my entire career was partnering with my business part
 It's actually pretty simple: as soon as something breaks, we ease off the gas, fix the constraint, then push forward again. We solve whatever the biggest bottleneck is at that moment — whether it's hiring, onboarding, customer service, or product issues. Once the problem is solved, we continue scaling until the next constraint appears. That cycle keeps growth fast but controlled.
 
 
-https://miro.medium.com/v2/resize:fit:720/format:webp/0*2YTYAxW2gz00qEb6
+![Kai Stone](/images/press/startup-savvy-kai-stone.webp)
 ## 5 Things You Need to Succeed as a Young Person in Business
 
 **1. Be willing to look dumb and make risky decisions.**
