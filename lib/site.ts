@@ -18,44 +18,93 @@ export function bookingUrl(content: string, source = 'website'): string {
 // Legacy export for backward compatibility — generic fallback
 export const BOOKING_URL = bookingUrl('website-generic');
 
-/** What a body is: a blog post under /blog or a service page under /trades. */
-export type BodyKind = 'blog' | 'trades';
+/** What a page is for tagging: a blog post under /blog/<slug> or a service page under /trades/<slug>. */
+export type PageKind = 'blog' | 'trades';
+/** Kept for callers that still say "body kind". */
+export type BodyKind = PageKind;
 
 /**
- * The booking URL for a Book A Call link written INTO the body of a post or a page (by the
- * content engine, or by hand in Sanity). Those links point at /contact, which redirects to the
- * funnel as utm_content=contact-redirect, so Cortana could not tell which post made the lead.
- *
- * Blog posts: the 54 posts imported in 2026-11 already carry utm_source=blog&utm_campaign=<slug>,
- * so new posts use the same two values and old and new posts show up together in Cortana.
- * Service pages: the body link joins its own hero and mid buttons (trades-<slug>-hero / -mid).
- *
- * Confirmed with Cortana on 2026-12-01: it keeps source, medium, campaign and content (content is
- * the "Ad" level), reports group Source > Campaign > Medium > Ad, a tagged Book A Call click wins
- * over an untagged page view in every model, and two leads already carry utm_source=blog with
- * the post slug as campaign. If the names ever change, change them here and only here.
+ * Where a Book A Call button sits. The spot is the whole of utm_content on a post or a service
+ * page, so a typo here would make a new row in Cortana: keep the list closed.
  */
-export function bodyBookingUrl(kind: BodyKind, slug: string): string {
-  if (kind === 'blog') {
-    const params = new URLSearchParams({ utm_source: 'blog', utm_campaign: slug });
-    return `${BASE_BOOKING_URL}?${params.toString()}`;
-  }
-  return bookingUrl(`trades-${slug}-body`);
+export const BOOKING_SPOTS = [
+  'header-nav',
+  'header-contact',
+  'products-dropdown',
+  'footer-top',
+  'footer-bottom',
+  'sticky-mobile',
+  'cta-wave',
+  'cta-no-wave',
+  'hero',
+  'mid',
+  'body',
+] as const;
+export type BookingSpot = (typeof BOOKING_SPOTS)[number];
+
+/** utm_source per page kind. Cortana (2026-12-02) wants service pages as their own source, "services". */
+const PAGE_SOURCE: Record<PageKind, string> = { blog: 'blog', trades: 'services' };
+
+/**
+ * /blog/<slug> is a post and /trades/<slug> is a service page; /blog, /blog/page/N, /trades, /press/...
+ * and everything else are not tagged pages. A trailing slash, a query string or a hash do not matter.
+ */
+export function pageKindFromPath(
+  pathname: string | null | undefined
+): { kind: PageKind; slug: string } | null {
+  const path = (pathname ?? '').split(/[?#]/)[0].replace(/\/+$/, '');
+  const m = /^\/(blog|trades)\/([^/]+)$/.exec(path);
+  if (!m) return null;
+  const kind = m[1] as PageKind;
+  if (kind === 'blog' && m[2] === 'page') return null;
+  return { kind, slug: m[2] };
+}
+
+/**
+ * The booking URL for a button on a blog post or a service page: utm_source=blog|services,
+ * utm_medium=cta, utm_campaign=<slug>, utm_content=<spot>. The slug as campaign is what the 54
+ * imported posts and Cortana's existing "blog" leads already carry, so old and new leads share a row.
+ *
+ * Confirmed with Cortana on 2026-12-01/02: it keeps source, medium, campaign and content (content is
+ * the "Ad" level), reports group Source > Campaign > Medium > Ad, a tagged Book A Call click wins
+ * over an untagged page view in every model, and service pages get the source "services". If the
+ * names ever change, change them here and only here.
+ */
+export function taggedBookingUrl(kind: PageKind, slug: string, spot: BookingSpot): string {
+  const params = new URLSearchParams({
+    utm_source: PAGE_SOURCE[kind],
+    utm_medium: 'cta',
+    utm_campaign: slug,
+    utm_content: spot,
+  });
+  return `${BASE_BOOKING_URL}?${params.toString()}`;
+}
+
+/**
+ * The booking URL for a button, decided by the page it sits on. On a post or a service page every
+ * button (header, footer, sticky bar, CTA band, hero, mid, body) carries that page's tags, so the
+ * lead lands under the post or the page in Cortana and not under "website". Anywhere else the
+ * site-wide tags are unchanged (utm_source=website, utm_campaign=book-a-call).
+ */
+export function pageBookingUrl(pathname: string | null | undefined, spot: BookingSpot): string {
+  const page = pageKindFromPath(pathname);
+  return page ? taggedBookingUrl(page.kind, page.slug, spot) : bookingUrl(spot);
 }
 
 /**
  * The href a body link should render with. A Book A Call link with no UTMs (/contact, the
  * contact page's full URL, or the bare funnel URL) becomes the tagged booking URL for this post
- * or page; every other link, including a funnel link that already carries UTMs, is unchanged.
+ * or page with the spot "body"; every other link, including a funnel link that already carries
+ * UTMs, is unchanged.
  */
 export function bodyLinkHref(
   href: string | undefined | null,
-  kind: BodyKind,
+  kind: PageKind,
   slug: string
 ): string {
   const trimmed = (href ?? '').trim();
   if (!trimmed) return '#';
-  return isUntaggedBookingHref(trimmed) ? bodyBookingUrl(kind, slug) : trimmed;
+  return isUntaggedBookingHref(trimmed) ? taggedBookingUrl(kind, slug, 'body') : trimmed;
 }
 
 const CONTACT_PATH = '/contact';

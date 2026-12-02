@@ -39,7 +39,8 @@ import {
   IconPhoneCall,
 } from '@tabler/icons-react';
 import Image from 'next/image';
-import { bookingUrl } from '@/lib/site';
+import type { BookingSpot } from '@/lib/site';
+import { useBookingUrl } from '@/lib/useBookingUrl';
 import classes from './Header.module.css';
 
 const productData = [
@@ -135,8 +136,10 @@ const aboutData = [
     icon: IconPhoneCall,
     title: 'Contact',
     description: 'Book a call with our team',
-    // Contact goes straight to the booking funnel (same destination as /contact).
-    href: bookingUrl('header-contact'),
+    // Contact goes straight to the booking funnel (same destination as /contact). The href is
+    // resolved in Header, so on a post or a service page it carries that page's tags.
+    href: '',
+    booking: 'header-contact' as const,
     external: true,
   },
 ];
@@ -149,6 +152,8 @@ interface LinkProps {
   description: string;
   href: string;
   external?: boolean;
+  /** A Book A Call entry: the href is the booking URL for this spot on the current page. */
+  booking?: BookingSpot;
 }
 
 const LinkButton = (item: LinkProps) => (
@@ -189,6 +194,9 @@ export function Header() {
   const [aboutLinksOpened, { toggle: toggleAboutLinks }] = useDisclosure(false);
   const pathname = usePathname();
   const desktop = useMediaQuery('(min-width: 75em)');
+  const headerNavHref = useBookingUrl('header-nav');
+  const headerContactHref = useBookingUrl('header-contact');
+  const productsDropdownHref = useBookingUrl('products-dropdown');
 
   // If the window grows to desktop size while the menu is open, close it so the page is not left locked.
   useEffect(() => {
@@ -196,7 +204,9 @@ export function Header() {
   }, [desktop, closeDrawer]);
 
   const productLinks = productData.map((item) => <LinkButton key={item.title} {...item} />);
-  const aboutLinks = aboutData.map((item) => <LinkButton key={item.title} {...item} />);
+  const aboutLinks = aboutData.map((item) => (
+    <LinkButton key={item.title} {...item} href={item.booking ? headerContactHref : item.href} />
+  ));
   const productsCurrent = (pathname ?? '').startsWith('/features/');
   const aboutCurrent = aboutData.some((item) => !item.external && isCurrent(pathname, item.href));
   const linkClass = (current: boolean) =>
@@ -273,7 +283,7 @@ export function Header() {
                     </Text>
                     <Button
                       component="a"
-                      href={bookingUrl('products-dropdown')}
+                      href={productsDropdownHref}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={classes.button}
@@ -333,7 +343,7 @@ export function Header() {
             </a>
             <Button
               component="a"
-              href={bookingUrl('header-nav')}
+              href={headerNavHref}
               target="_blank"
               rel="noopener noreferrer"
               className={classes.button}
@@ -418,7 +428,7 @@ export function Header() {
             Log in
           </a>
           <a
-            href={bookingUrl('header-nav')}
+            href={headerNavHref}
             target="_blank"
             rel="noopener noreferrer"
             className={classes.linkModal}

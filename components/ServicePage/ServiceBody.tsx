@@ -3,7 +3,7 @@ import { Container, Title, Text, Button } from '@mantine/core';
 import Image from 'next/image';
 import { PortableText } from '@portabletext/react';
 import { urlFor } from '@/lib/sanity';
-import { bodyLinkHref, bookingUrl } from '@/lib/site';
+import { bodyLinkHref, pageBookingUrl } from '@/lib/site';
 import { SanityServicePage } from '@/lib/servicePage';
 import classes from './ServiceBody.module.css';
 
@@ -74,7 +74,7 @@ export function ServiceBody({ page }: { page: SanityServicePage }) {
                 </div>
                 <Button
                   component="a"
-                  href={bookingUrl(`trades-${slug}-mid`)}
+                  href={pageBookingUrl(`/trades/${slug}`, 'mid')}
                   target="_blank"
                   rel="noopener noreferrer"
                   size="lg"

@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { usePathname } from 'next/navigation';
+import { pageBookingUrl } from '@/lib/site';
 import { OurProcessSection } from '@/components/ProcessSection/OurProcessSection';
 import { CTA } from '@/components/CTA-Wave/CTA';
 import { TestimonialSection } from '@/components/TestimonialSection/TestimonialSection';
@@ -30,7 +31,11 @@ export const LayoutWrapper: React.FC<LayoutWrapperProps> = ({ children, footerBl
       <main>{children}</main>
       {!showNothing && (
         <>
-          {shouldShowOurProcessSection ? <CTA /> : <CTANoWave />}
+          {shouldShowOurProcessSection ? (
+            <CTA bookingHref={pageBookingUrl(pathname, 'cta-wave')} />
+          ) : (
+            <CTANoWave bookingHref={pageBookingUrl(pathname, 'cta-no-wave')} />
+          )}
           {shouldShowOurProcessSection && <OurProcessSection />}
           <TestimonialSection />
         </>
