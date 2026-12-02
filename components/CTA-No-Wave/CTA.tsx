@@ -1,10 +1,10 @@
 import { Text, Title, Button, Container } from '@mantine/core';
 import Image from 'next/image';
 
-import { bookingUrl } from '@/lib/site';
 import classes from './CTA.module.css';
 
-export function CTANoWave() {
+/** The band under the page. `bookingHref` comes from LayoutWrapper, which knows the page (see pageBookingUrl). */
+export function CTANoWave({ bookingHref }: { bookingHref: string }) {
   return (
     <div className={classes.outer}>
       <Container size="lg" className={classes.wrapper}>
@@ -18,7 +18,7 @@ export function CTANoWave() {
           </Text>
           <Button
             component="a"
-            href={bookingUrl('cta-no-wave')}
+            href={bookingHref}
             target="_blank"
             rel="noopener noreferrer"
             size="xl"

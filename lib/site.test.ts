@@ -1,5 +1,12 @@
 /// <reference types="jest" />
-import { bodyBookingUrl, bodyLinkHref, bookingUrl, isUntaggedBookingHref } from './site';
+import {
+  bodyLinkHref,
+  bookingUrl,
+  isUntaggedBookingHref,
+  pageBookingUrl,
+  pageKindFromPath,
+  taggedBookingUrl,
+} from './site';
 
 describe('isUntaggedBookingHref', () => {
   it.each([
@@ -36,30 +43,75 @@ describe('isUntaggedBookingHref', () => {
   });
 });
 
-describe('bodyBookingUrl', () => {
-  it('tags a blog post the way the imported posts already are', () => {
-    expect(bodyBookingUrl('blog', 'roofing-leads')).toBe(
-      'https://grow.stonesystems.io?utm_source=blog&utm_campaign=roofing-leads'
+describe('pageKindFromPath', () => {
+  it.each([
+    ['/blog/roofing-leads', { kind: 'blog', slug: 'roofing-leads' }],
+    ['/blog/roofing-leads/', { kind: 'blog', slug: 'roofing-leads' }],
+    ['/blog/roofing-leads?ref=x#faq', { kind: 'blog', slug: 'roofing-leads' }],
+    ['/trades/roofing-seo', { kind: 'trades', slug: 'roofing-seo' }],
+  ])('%s is a tagged page', (path, expected) => {
+    expect(pageKindFromPath(path)).toEqual(expected);
+  });
+
+  it.each([
+    '/',
+    '/blog',
+    '/blog/',
+    '/blog/page/3',
+    '/trades',
+    '/press/meet-kai-stone',
+    '/features/seo',
+    '/results',
+    '',
+    null,
+    undefined,
+    '/blog/a/b',
+  ])('%s is not', (path) => {
+    expect(pageKindFromPath(path as string)).toBeNull();
+  });
+});
+
+describe('taggedBookingUrl and pageBookingUrl', () => {
+  it('tags a blog post with the slug as campaign and the spot as content', () => {
+    expect(taggedBookingUrl('blog', 'roofing-leads', 'header-nav')).toBe(
+      'https://grow.stonesystems.io?utm_source=blog&utm_medium=cta&utm_campaign=roofing-leads&utm_content=header-nav'
     );
   });
 
-  it('tags a service page body like its own buttons', () => {
-    expect(bodyBookingUrl('trades', 'electrician-seo')).toBe(
-      bookingUrl('trades-electrician-seo-body')
+  it('tags a service page as the source "services"', () => {
+    expect(taggedBookingUrl('trades', 'electrician-seo', 'hero')).toBe(
+      'https://grow.stonesystems.io?utm_source=services&utm_medium=cta&utm_campaign=electrician-seo&utm_content=hero'
     );
-    expect(bodyBookingUrl('trades', 'electrician-seo')).toContain(
-      'utm_content=trades-electrician-seo-body'
-    );
+  });
+
+  it('decides from the path: every spot on a post or a service page carries its tags', () => {
+    for (const spot of ['header-nav', 'footer-top', 'sticky-mobile', 'cta-wave', 'body'] as const) {
+      expect(pageBookingUrl('/blog/hvac-marketing-agency', spot)).toBe(
+        taggedBookingUrl('blog', 'hvac-marketing-agency', spot)
+      );
+      expect(pageBookingUrl('/trades/roofing-seo/', spot)).toBe(
+        taggedBookingUrl('trades', 'roofing-seo', spot)
+      );
+    }
+  });
+
+  it('leaves every other page on the site-wide tags', () => {
+    for (const path of ['/', '/blog', '/blog/page/2', '/trades', '/press/meet-kai-stone', null]) {
+      expect(pageBookingUrl(path, 'header-nav')).toBe(bookingUrl('header-nav'));
+      expect(pageBookingUrl(path, 'header-nav')).toContain(
+        'utm_source=website&utm_medium=cta&utm_campaign=book-a-call'
+      );
+    }
   });
 });
 
 describe('bodyLinkHref', () => {
   it('replaces an untagged Book A Call link', () => {
     expect(bodyLinkHref('https://stonesystems.io/contact', 'blog', 'hvac-marketing-agency')).toBe(
-      'https://grow.stonesystems.io?utm_source=blog&utm_campaign=hvac-marketing-agency'
+      'https://grow.stonesystems.io?utm_source=blog&utm_medium=cta&utm_campaign=hvac-marketing-agency&utm_content=body'
     );
     expect(bodyLinkHref('/contact', 'trades', 'real-estate-marketing')).toBe(
-      bookingUrl('trades-real-estate-marketing-body')
+      'https://grow.stonesystems.io?utm_source=services&utm_medium=cta&utm_campaign=real-estate-marketing&utm_content=body'
     );
   });
 

@@ -4,7 +4,7 @@ import type { ReactNode } from 'react';
 import { Text, Container, ActionIcon, Group, rem, Flex, Divider, Button } from '@mantine/core';
 import { IconBrandYoutube, IconBrandInstagram } from '@tabler/icons-react';
 import Image from 'next/image';
-import { bookingUrl } from '@/lib/site';
+import { useBookingUrl } from '@/lib/useBookingUrl';
 import classes from './Footer.module.css';
 
 const data = [
@@ -47,6 +47,8 @@ interface FooterProps {
 }
 
 export function Footer({ blogColumn }: FooterProps) {
+  const footerTopHref = useBookingUrl('footer-top');
+  const footerBottomHref = useBookingUrl('footer-bottom');
   const groups = data.map((group, groupIndex) => {
     const links = group.links.map((linkItem) => (
       <Text
@@ -87,7 +89,7 @@ export function Footer({ blogColumn }: FooterProps) {
             <Text className={classes.cta}>Ready to get started?</Text>
             <Button
               component="a"
-              href={bookingUrl('footer-top')}
+              href={footerTopHref}
               target="_blank"
               rel="noopener noreferrer"
               className={classes.button}
@@ -104,7 +106,7 @@ export function Footer({ blogColumn }: FooterProps) {
           <Text className={classes.description}>Want to learn more about how we can help?</Text>
           <Button
             component="a"
-            href={bookingUrl('footer-bottom')}
+            href={footerBottomHref}
             target="_blank"
             rel="noopener noreferrer"
             className={classes.button}

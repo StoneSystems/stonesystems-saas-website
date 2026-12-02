@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { bookingUrl } from '@/lib/site';
+import { pageBookingUrl } from '@/lib/site';
 import classes from './StickyCta.module.css';
 
 /** Pages where the bar never shows: Careers, VSL and the legal pages (decision 48, 25a). */
@@ -85,7 +85,7 @@ export function StickyCta() {
       {/* Keeps the page's last lines (footer copyright) reachable above the fixed bar. */}
       <div className={classes.spacer} aria-hidden="true" />
       <a
-        href={bookingUrl('sticky-mobile')}
+        href={pageBookingUrl(pathname, 'sticky-mobile')}
         target="_blank"
         rel="noopener noreferrer"
         className={visible ? `${classes.bar} ${classes.visible}` : classes.bar}

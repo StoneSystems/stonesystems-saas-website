@@ -1,6 +1,6 @@
 import { Container, Title, Text, Button } from '@mantine/core';
 import Image from 'next/image';
-import { bookingUrl } from '@/lib/site';
+import { pageBookingUrl } from '@/lib/site';
 import { SanityServicePage, pictureUrl } from '@/lib/servicePage';
 import classes from './ServiceHero.module.css';
 
@@ -50,7 +50,7 @@ export function ServiceHero({ page }: { page: SanityServicePage }) {
             <div className={classes.actions}>
               <Button
                 component="a"
-                href={bookingUrl(`trades-${slug}-hero`)}
+                href={pageBookingUrl(`/trades/${slug}`, 'hero')}
                 target="_blank"
                 rel="noopener noreferrer"
                 size="xl"
