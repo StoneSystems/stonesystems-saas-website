@@ -7,6 +7,12 @@ import {
   pictureUrl,
   servicePagePath,
 } from '@/lib/servicePage';
+import { getServiceArticle } from '@/lib/serviceArticle';
+import { client, ALL_POSTS_QUERY, SanityBlogPost } from '@/lib/sanity';
+import { pickRelatedPosts } from '@/lib/relatedPosts';
+import { PostArticle } from '@/components/Blog/PostArticle/PostArticle';
+import { KeepReading } from '@/components/Blog/KeepReading/KeepReading';
+import { ServicePagesByTrade } from '@/components/ServicePage/ServicePagesByTrade/ServicePagesByTrade';
 import { ServiceHero } from '@/components/ServicePage/ServiceHero';
 import { ServiceIntro } from '@/components/ServicePage/ServiceIntro';
 import { ServiceIncludes } from '@/components/ServicePage/ServiceIncludes';
@@ -34,7 +40,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!page) return { title: 'Page Not Found | Stone Systems' };
 
   const url = `${SITE}${servicePagePath(params.slug)}`;
-  const title = page.metaTitle || `${page.title} | Stone Systems`;
+  const article = getServiceArticle(params.slug);
+  const title = article?.metaTitle || page.metaTitle || `${page.title} | Stone Systems`;
+  const description = article?.metaDescription || page.metaDescription;
   const image = pictureUrl(page.hero.picture, 1200);
   const images = image
     ? [{ url: image.startsWith('/') ? `${SITE}${image}` : image, alt: page.hero.picture?.alt }]
@@ -42,11 +50,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return {
     title,
-    description: page.metaDescription,
+    description,
     alternates: { canonical: url },
     openGraph: {
       title,
-      description: page.metaDescription,
+      description,
       url,
       siteName: 'Stone Systems',
       type: 'website',
@@ -55,7 +63,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     twitter: {
       card: 'summary_large_image',
       title,
-      description: page.metaDescription,
+      description,
       images,
     },
   };
@@ -65,7 +73,13 @@ export default async function ServicePage({ params }: PageProps) {
   const page = await getServicePage(params.slug);
   if (!page) notFound();
 
-  const [links, posts] = await Promise.all([getServicePageLinks(), getRelatedPosts(page.trade)]);
+  const article = getServiceArticle(params.slug);
+  const [links, posts] = await Promise.all([
+    getServicePageLinks(),
+    article
+      ? (client.fetch(ALL_POSTS_QUERY) as Promise<SanityBlogPost[]>)
+      : getRelatedPosts(page.trade),
+  ]);
   const others = links.filter((link) => link.slug !== params.slug);
   const sameTrade = others.filter((link) => link.trade === page.trade);
   const sameService = others.filter(
@@ -74,13 +88,14 @@ export default async function ServicePage({ params }: PageProps) {
   const siblings = [...sameTrade, ...sameService].slice(0, 12);
 
   const url = `${SITE}${servicePagePath(params.slug)}`;
+  const faq = article?.faq ?? page.faq;
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'Service',
-      name: page.title,
+      name: article?.title ?? page.title,
       serviceType: `${page.trade} ${page.service}`,
-      description: page.metaDescription,
+      description: article?.metaDescription ?? page.metaDescription,
       url,
       provider: {
         '@type': 'Organization',
@@ -100,12 +115,12 @@ export default async function ServicePage({ params }: PageProps) {
         { '@type': 'ListItem', position: 3, name: `${page.trade} ${page.service}`, item: url },
       ],
     },
-    ...(page.faq.length > 0
+    ...(faq.length > 0
       ? [
           {
             '@context': 'https://schema.org',
             '@type': 'FAQPage',
-            mainEntity: page.faq.map((item) => ({
+            mainEntity: faq.map((item) => ({
               '@type': 'Question',
               name: item.question,
               acceptedAnswer: { '@type': 'Answer', text: item.answer },
@@ -115,12 +130,51 @@ export default async function ServicePage({ params }: PageProps) {
       : []),
   ];
 
+  const structuredData = (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+    />
+  );
+
+  if (article) {
+    const heroUrl = pictureUrl(page.hero.picture, 1200);
+    return (
+      <>
+        {structuredData}
+        <PostArticle
+          kind="trades"
+          slug={params.slug}
+          title={article.title}
+          hero={heroUrl ? { url: heroUrl, alt: page.hero.picture?.alt || article.title } : null}
+          searchIntent={article.searchIntent}
+          date={article.updatedDate}
+          author={article.author}
+          targetKeyword={page.targetKeyword}
+          excerpt={article.metaDescription}
+          content={article.content}
+          backLink={{ href: '/trades', label: '← Back to Trades' }}
+        >
+          <ServicePagesByTrade
+            heading={`More ${page.service} by trade`}
+            text="The same work, for the other trades we build for."
+            pages={siblings}
+            width="narrow"
+          />
+          <KeepReading
+            posts={pickRelatedPosts({ ...page, title: article.title }, posts, 3)}
+            servicePages={[]}
+            newer={null}
+            older={null}
+          />
+        </PostArticle>
+      </>
+    );
+  }
+
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      {structuredData}
       <ServiceHero page={page} />
       <ServiceIntro page={page} />
       <ServiceIncludes page={page} />
