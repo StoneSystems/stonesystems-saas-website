@@ -1,3 +1,5 @@
+import { servicePageUpdatedAt } from '@/lib/serviceArticle';
+
 export const dynamic = 'force-dynamic';
 
 const SANITY_QUERY_URL = 'https://0797qc4z.api.sanity.io/v2024-01-01/data/query/production';
@@ -140,7 +142,7 @@ export async function GET() {
         .map(
           ({ slug, updatedAt }) => `
         <url>
-          <loc>${baseUrl}/trades/${slug}</loc>${lastmod(updatedAt)}
+          <loc>${baseUrl}/trades/${slug}</loc>${lastmod(servicePageUpdatedAt(slug, updatedAt))}
           <changefreq>monthly</changefreq>
         </url>
       `

@@ -1,0 +1,2324 @@
+{
+  "title": "Electrician SEO: Get Found and Booked in Local Search",
+  "metaTitle": "Electrician SEO: Get Found and Booked in Local Search",
+  "metaDescription": "Electrician SEO turns local searches into booked jobs. See what to fix first on your website and Google listing, and how to tell if it pays. No contracts.",
+  "searchIntent": "Commercial",
+  "author": "Michael Vanhoutte",
+  "updatedDate": "2026-12-15",
+  "content": [
+    {
+      "_type": "block",
+      "_key": "9a007c5fdd3f",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "e1e2f531d485",
+          "text": "Electrician SEO is the work that puts your company in the map pack and the first page of results when someone nearby searches for an electrician. Your crew is good and your reviews are good, but a quiet phone is a visibility problem, not a skill problem. Here is what to fix first, in the order that actually moves calls.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "5589c269bd92",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b98b93fe2b49",
+          "text": "What Electrician SEO Is and Why It Pays",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "77e16e192317",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "49333f75c771",
+          "text": "Electrician SEO is five jobs running at once: pages for each service and each town, an accurate Google listing, clean technical site health, off-site signals like citations and reviews, and a monthly read on what changed.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "12a6bdeee758",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "48c1c2465d90",
+          "text": "Electrical work gets bought in a hurry. A panel trips and will not reset. A breaker smells hot. A rough-in inspection fails the day before drywall. The customer pulls out a phone, searches, and calls one of the first map results.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "93286bd58794",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "0e4c40f88bba",
+          "text": "Nobody comparison shops at 9pm with a dead panel.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "image",
+      "_key": "92ed64697a1a",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-6bc6b839f5ef63241dbd0893b899f735deb62fb4-1200x896-png"
+      },
+      "alt": "Electrician's van parked outside a suburban home"
+    },
+    {
+      "_type": "block",
+      "_key": "59a4bd20d93e",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "cb1fe26ac94a",
+          "text": "Planned work starts the same way. Panel upgrades, whole-home rewires and charger installs all begin with a search.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "01833fb14e7b",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "f1997f66c828",
+          "text": "Demand is not your problem. The Bureau of Labor Statistics projects employment of electricians to grow 9 percent from 2025 to 2035, against 3 percent for all occupations, in its ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "1bedc63c4d0b",
+          "text": "Occupational Outlook Handbook for electricians",
+          "marks": [
+            "273618424fe8"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "3395b17e617c",
+          "text": ". The jobs are there. The question is who gets found.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "273618424fe8",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "835582e20a04",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b1e75e6a5bd7",
+          "text": "The business math is simple. Paid placement stops the day you stop paying. Search visibility you build keeps working after the invoice clears, and it compounds, because every service page and town page is another door in.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "9aa23d16267f",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "23e3657e0c16",
+          "text": "Count calls, booked jobs and repeat customers. Not traffic charts. For the wider picture around search, read our guide to ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "df89e5be07cc",
+          "text": "electrician marketing",
+          "marks": [
+            "aab98d2d308c"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "60d5a2b1f8d0",
+          "text": ".",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "aab98d2d308c",
+          "href": "https://stonesystems.io/blog/electrician-marketing"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "4152dc7378a7",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "11bc348aab84",
+          "text": "Google Business Profile Optimization for Electrical Companies",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "bd25ec43f31b",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "35037737c583",
+          "text": "Local results are their own surface, and your listing is what feeds it. Treat it like a storefront.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "f946ddcfbfdf",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b43ce623534e",
+          "text": "Google says its local results are based mainly on ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "8a79ba190858",
+          "text": "relevance, distance and popularity",
+          "marks": [
+            "875d26589d55"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "9481004b8713",
+          "text": ". You cannot change distance. You can change the other two.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "875d26589d55",
+          "href": "https://support.google.com/business/answer/7091"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "a1ef2a2517f4",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "bbe29a1af0b5",
+          "text": "Work the listing in this order:",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "e30c911ce47d",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "f6e01986c5fa",
+          "text": "Primary category.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "bf1f80bbf63d",
+          "text": " \"Electrician\" is usually right. Vague or overly narrow categories cost you.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "8b92f73ff5fc",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "6be8979bf85a",
+          "text": "Services.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "716afdc59fea",
+          "text": " Add every service you actually sell, named the way customers say it.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "8a31f8f4eded",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "17801aab05b3",
+          "text": "Photos.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "0a61b46c174f",
+          "text": " Real job photos only. Open panels, finished charger installs, clean trim-out.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "5f26ee6ac675",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "012964b0dcb0",
+          "text": "Service area.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "75cf20932c51",
+          "text": " Set it the way the business runs, not every county within two hours.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "d32cde1bfa81",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "42696211c8f0",
+          "text": "Hours.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "b728c16f001d",
+          "text": " Include after-hours availability if you take emergency calls.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "ed3987bcad85",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "2dbb0127a331",
+          "text": "Reviews.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "1c504bbc62df",
+          "text": " Reply to all of them, good and bad, in your own voice.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "692c3547d594",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "6e6329805a48",
+          "text": "Reviews feed ranking and closing at the same time. Someone choosing between two map results reads the last three reviews and decides.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "1fce2640358c",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "a931f378ceae",
+          "text": "The hard part is asking. Nobody wants to pitch a review while the panel cover is still off, and by the time the crew is back at the shop the moment is gone. Our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "c3ccd3fe4bae",
+          "text": "5-star review funnel",
+          "marks": [
+            "6654bc0fee82"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "3df6446e0822",
+          "text": " texts the customer a review link once the job closes out, so the ask happens on its own.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "6654bc0fee82",
+          "href": "https://stonesystems.io/features/5-star-magic-funnel"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "6d23bdfed49b",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b740b68d28db",
+          "text": "More detail sits in our guide to ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "cc9185df6ad1",
+          "text": "Google Business Profile for contractors",
+          "marks": [
+            "563cfca84414"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "0d7fc23644bc",
+          "text": ".",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "563cfca84414",
+          "href": "https://stonesystems.io/blog/google-business-profile-for-contractors"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "6633164ea269",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ac11ab018ff7",
+          "text": "Keyword Research and Search Intent",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "bca1a4793e01",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "524dd438a885",
+          "text": "Your keyword list is already written. It is your service menu.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "8e2c16ae830e",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "56003b7b0574",
+          "text": "Panel upgrade. Aluminum wiring replacement. Whole-home rewire. EV charger installation. Generator install. Troubleshooting. Recessed lighting. Commercial tenant fit-out.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "5b38f68be886",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "188f53ee863e",
+          "text": "Pair each one with the towns you actually drive to. Service plus city is the backbone.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "c0ece2fb3cf9",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "e6b4fb187f97",
+          "text": "\"Panel upgrade Fort Mill\" gets fewer searches than \"panel upgrade\" and is worth far more to you, because the person typing it can hire you.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "a4d71786fb89",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "9e3f68fbbc0e",
+          "text": "Then split the list in two:",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "606ff62db689",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "7f9bc9099b9f",
+          "text": "Emergency intent",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "78a1e7e8705f",
+          "text": " (\"no power,\" \"burning smell outlet,\" \"electrician open now\") needs a fast page that says you answer after hours, with the phone number right there.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "79b99be26f8a",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "270948dd8f41",
+          "text": "Planned-project intent",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "e789218bb072",
+          "text": " (\"cost to upgrade to 200 amp,\" \"EV charger installation requirements\") needs explanation, photos and a quote form.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "8e5416c135a6",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "3a56b676fec8",
+          "text": "Same company. Different intent. Different page.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "cb5073c7b99d",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b3af6e5f1a45",
+          "text": "Commercial searches get their own treatment. A property manager hiring for tenant improvement work cares about scheduling, licensing and references, not a residential price range.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "d6db24e03d30",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "eb1cc27849b0",
+          "text": "Skip the terms that feel productive and book nothing. National keywords and DIY how-tos like \"how to wire a three-way switch\" bring readers who are solving it themselves. Our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "1d665ae50093",
+          "text": "SEO for contractors work",
+          "marks": [
+            "43dfab99dee0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "38c8cfcc6269",
+          "text": " is built around the terms that end in a phone call.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "43dfab99dee0",
+          "href": "https://stonesystems.io/features/seo"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "63cf1417f252",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "7602230c43e7",
+          "text": "Local SEO Essentials for Electricians",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "6f765e816f9c",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "d800593b795a",
+          "text": "A common gap on electrical contractor sites is content structure. One \"Areas We Serve\" page listing ten towns does not rank for any of those towns.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "b4d30bcbb5dc",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "a6af89872bf2",
+          "text": "Each town needs a real page: the work you actually do there, the permit situation in that jurisdiction, and photos from local jobs. Thin pages that only swap the city name are the doorway pages Google's spam policies warn about, and they do not hold up.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "d0217675ebcb",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "125af964bca6",
+          "text": "You run vans out of a shop, not a showroom. Set the listing up as a service area business and state your coverage plainly on the site.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "7bfbfd4afeec",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "f332262b5b43",
+          "text": "Run this checklist against your own site this week:",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "d971c116e675",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "f534548807a1",
+          "text": "On-site:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "092559067034",
+          "text": " every service has its own page, every town has its own page, each written for one keyword and not competing with another.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "330eac0a8ed6",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "bdf57861c893",
+          "text": "Off-site:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "75e12ab4ce9c",
+          "text": " name, address and phone match everywhere they appear.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "06335ed6bf83",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "d865e4ae1cb3",
+          "text": "Technical:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "2b7656a06fa7",
+          "text": " fast on a phone, SSL, working sitemap, nothing blocked from Google.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "29788ad809e1",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "038afa120813",
+          "text": "Google listing:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "397a65583eed",
+          "text": " claimed, verified, correct category, full service list, real photos.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "b86b4f66c99a",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "58c8348c2ef4",
+          "text": "Reporting:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "fca6bd207624",
+          "text": " you know which keywords moved and which pages produced calls last month.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "eba2ef07343e",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "944edd0151b6",
+          "text": "Our deeper breakdown of ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "377d7ff4678b",
+          "text": "local SEO for contractors",
+          "marks": [
+            "609e24e3cf69"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "b46f01cb6225",
+          "text": " covers how the five pieces fit together.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "609e24e3cf69",
+          "href": "https://stonesystems.io/blog/local-seo-for-contractors"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "e41bd5ee8186",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "57de1cba867f",
+          "text": "Electrician Website Design That Turns Visitors Into Leads",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "cef43f7f1b05",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "0a207db6b41f",
+          "text": "Many of the people who find you are holding a phone, often standing next to the problem. The page has to be useful immediately.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "68b477bc05e1",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "72e887a39fc2",
+          "text": "That means:",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "5fc9bc73b803",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "55f3096c793e",
+          "text": "Fast mobile load.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "0fc630f8559c",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "a6a9274c8de7",
+          "text": "Phone number visible above the fold.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "52db65d4ab34",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b943a88e9d4e",
+          "text": "A tap-to-call button a thumb can hit without zooming.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "8111c6f37b5f",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "0a44eb905b37",
+          "text": "A short quote form. Four or five fields, not twelve.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "f967d48edd15",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "334d4c63f8ef",
+          "text": "License number and insurance stated on the page.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "3b0b9b2e4c5a",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "63f05dd4b8c2",
+          "text": "One page per service and one per town, so the visitor lands on what they searched for.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "image",
+      "_key": "7478da9a1bd8",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-d3514be5fb15f07aa63bbbb6616812ac9c97bcf5-1200x896-png"
+      },
+      "alt": "Electrician taking a call at the back of his truck"
+    },
+    {
+      "_type": "block",
+      "_key": "8ee4eb63fde0",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "bb512626e49a",
+          "text": "Here is the part most SEO advice skips. Ranking is wasted if nobody answers.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "67912c415ef1",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "600051c0b09c",
+          "text": "You are in a crawlspace, the phone rings, it goes to voicemail, and that caller is already dialing the next result.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "8c73cbd1f186",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "82cf2593f303",
+          "text": "Missed-call text back",
+          "marks": [
+            "d2b9d77b7085"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "806accb4adc5",
+          "text": " catches it. When you cannot pick up, the caller gets a text right away. ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "01b5ad6f5b0a",
+          "text": "Automated lead follow-up",
+          "marks": [
+            "59ecd0e02622"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "198eecdf8ee8",
+          "text": " keeps new form leads warm until you can respond.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "d2b9d77b7085",
+          "href": "https://stonesystems.io/features/missed-call-text-back"
+        },
+        {
+          "_type": "link",
+          "_key": "59ecd0e02622",
+          "href": "https://stonesystems.io/features/automated-lead-follow-up"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "9f8118be43c7",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ffcfc77d10f0",
+          "text": "Pair that with a ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "7c6643f6cb09",
+          "text": "contractor website built to get the call",
+          "marks": [
+            "a29d98201868"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "06e263106d19",
+          "text": " and the traffic you earn stops leaking out the bottom.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "a29d98201868",
+          "href": "https://stonesystems.io/features/functional-website"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "96ceff34728a",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "5eaca4f60b71",
+          "text": "On-Page SEO for Electrician Websites",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "ddfff5214a61",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "5d6e7f1bd49e",
+          "text": "Every page should be built to win one thing.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "1f447a654509",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "7971e5545024",
+          "text": "Put the target keyword in the title tag, the H1 and the first paragraph, written the way a customer would say it. \"200 Amp Panel Upgrades in Rock Hill, SC\" beats \"Our Electrical Services.\"",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "f557fff68156",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "3dc9cd832eb6",
+          "text": "Use headings to answer what that page exists for: what the job involves, how long it takes, what has to happen first, what the inspector looks at. Write alt text that describes the photo, which also helps anyone using a screen reader.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "bfe7bb256f2a",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "4c94d6cf7ce3",
+          "text": "Internal links are what contractors leave on the table. Your panel upgrade page should link to the towns where you do that work. Each town page should link back to the services you offer there.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "34dbc597b265",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "c9fc11787d93",
+          "text": "Ten focused service pages give you ten chances. One catch-all page gives you one.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "19e3a309c2af",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "c77dffd9c29b",
+          "text": "Then keep score. Pages sitting on the edge of page one are the cheapest wins available, and they only get pushed further if somebody is watching them month to month.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "8ad3eb049af1",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "3cd046e39023",
+          "text": "Content That Earns Calls",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "c184a1173fff",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "2a129a39d647",
+          "text": "Blog content earns calls when it sits next to a buying decision. The topics that work are the ones customers ask in the driveway:",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "02474f172cf6",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "8c87e030c1fc",
+          "text": "What a panel upgrade actually involves.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "582b2b4f8231",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "8b32872bef94",
+          "text": "The signs a house needs rewiring.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "d8cdcf21618e",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "a8b466f379dc",
+          "text": "What a failed inspection means and what it takes to clear it.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "82122deb44dc",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "76a64f62957f",
+          "text": "How load calculations work before a charger goes in.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "14e198e00cd7",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "17e48d606b4a",
+          "text": "What drives rewire price up or down.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "image",
+      "_key": "60ffa44d6e35",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-33b252476db27db3cc489ff68b6a8c6c6f14f7e1-1200x896-png"
+      },
+      "alt": "Electrician mounting an EV charger in a garage"
+    },
+    {
+      "_type": "block",
+      "_key": "b44870a2f94f",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "37b63f01102a",
+          "text": "Explain cost in words rather than numbers. Panel location, service entrance condition, drywall repair, permit fees. That answers honestly without boxing you into a quote.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "3a81d2dffac5",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "6ea3b187b859",
+          "text": "Your edge is job-site experience. A generic blog cannot describe what cloth-wrapped wiring looks like in a 1950s attic, or why a meter base swap means a utility disconnect appointment. Write what you have seen.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "c39fe72801a8",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "92f524df4f74",
+          "text": "Code makes a strong recurring topic because it moves on a revision cycle and customers get confused by it. If you explain why a circuit needs AFCI or GFCI protection, point to the ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "963d92a51883",
+          "text": "National Electrical Code published by NFPA",
+          "marks": [
+            "218b441b8651"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "45a8d64ecfd6",
+          "text": " in the same sentence, and say which edition your jurisdiction has adopted. Adoption is not the same everywhere.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "218b441b8651",
+          "href": "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "aed7c4aca66b",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "65350f88f584",
+          "text": "Technical SEO and Off-Page Signals",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "ecc5b505bf60",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "96335805587a",
+          "text": "None of the content work matters if the site is broken underneath.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "9a8ba33e2293",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "a9b4ba58ee5d",
+          "text": "Load speed comes first. Mobile display comes second, because that is where people search when something breaks. After that the list is short and checkable:",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "cdc42f942747",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "9a2559c35469",
+          "text": "SSL, so the browser does not flag you.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "ab692c808b95",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "94989894b2f6",
+          "text": "Clean redirects, so old URLs land somewhere useful.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "f9daff92830d",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "7f367bc54c41",
+          "text": "A working sitemap, so every service and town page gets found.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "43163fd85650",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ad847c0eeb97",
+          "text": "No page blocked by robots.txt or a stray noindex tag, which is a common reason a new site never appears.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "0cd60b884065",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "d406ed5b52de",
+          "text": "Structured data using the schema.org LocalBusiness and Electrician types, so your category, service area, hours and phone are stated in a format search engines read without guessing.",
+          "marks": []
+        }
+      ],
+      "markDefs": [],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "fbce8d54c717",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "1e7a99001f93",
+          "text": "Treat Search Console as routine maintenance. Crawl errors and security warnings show up there first.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "b81974c61bfe",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "474a65b3b394",
+          "text": "Off-page work is mostly being listed accurately where your trade belongs: industry directories, the local chamber, trade association member pages, supplier and manufacturer dealer locators, licensing records.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "09bfc652b4b0",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "763eba190e37",
+          "text": "Consistency beats volume. Ten listings with identical details do more than fifty with three different phone numbers and an old suite number. Mismatched data gives search engines less to trust.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "b8824040fe72",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "c6da476afc8b",
+          "text": "Links get earned sideways. A supplier naming you as a certified installer. A local news story about a storm response. A charitable project your company wired. What is worth doing monthly is watching: new links, lost links, and whether the sources are places an electrical contractor should plausibly appear.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "7a2784c12ccb",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "93aa6da1ec5c",
+          "text": "Showing Up in AI Answers",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "fed867e985d3",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "9b295d775b1b",
+          "text": "Some customers now ask an AI assistant instead of scrolling results. Those systems pull from the open web and from local business data, so they favor companies with clear statements of what they do and where, an accurate listing, details that match across every site they appear on, and pages that answer a question directly.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "934e0507034e",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "fcafe97c31c7",
+          "text": "Write sentences a machine can quote without guessing.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "b80544eaa3b8",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "be701d2cbb21",
+          "text": "\"We are a licensed electrical contractor serving Charlotte, Matthews and Indian Trail, specializing in panel upgrades, rewires and EV charger installation\" is quotable. \"Your trusted partner in electrical excellence\" is not.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "0c3c4ac1ba40",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "74b4a9545edf",
+          "text": "Start with three pages. Rewrite your homepage so the first paragraph names your trade, services and towns. Rewrite your about page so it states licensing, service area and years operating as plain fact. Rewrite your top service page so the first 50 words answer the question the title asks.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "a19d41efac10",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "1b9deca87786",
+          "text": "Nobody can promise placement in an AI answer. Clean, specific, consistent pages are the lever that helps, and it is the same lever that helps rankings. Our overview of ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "7116dfb975e1",
+          "text": "SEO for home services",
+          "marks": [
+            "f29b74a5c089"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "8fc888715097",
+          "text": " goes further on this.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "f29b74a5c089",
+          "href": "https://stonesystems.io/trades/seo-for-home-services"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "c666b25f1840",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "c705fd0eeb51",
+          "text": "Measuring What SEO Returns",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "6e4ffef6ce78",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "31ac7a2ab078",
+          "text": "Traffic is not the scoreboard. Track calls and form fills, which page produced them, which town the searcher was in, how many became booked jobs, and average job value by service type.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "a88d3d960d06",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "3baa8d23aa28",
+          "text": "Once you know a charger install is worth more than a fixture swap, you know which pages deserve the next hour of work.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "ca2821164c69",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "61901f469776",
+          "text": "Be honest about lead quality. If sessions climb and booked work does not, the keywords are wrong, the pages are pulling researchers instead of buyers, or the calls are not getting answered. That is a diagnosis, not a reason to quit.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "2fe5fc9be712",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "997f7fbce587",
+          "text": "A useful monthly SEO report tells you five things: traffic, keyword rankings, links, site health, and what to do next. The last one matters most. A report without a recommendation is a receipt.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "20890f569de1",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "e738265aa05c",
+          "text": "Set expectations accordingly. The work builds over months, because pages have to be published, indexed, linked and trusted. Long, specific terms usually move before competitive service plus city phrases. Judge the trend across quarters.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "b46a47e9c769",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "fbd46d4a7ae7",
+          "text": "Why Owners Hand This Off",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "f81ef19aca3f",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "dfa14fea54d0",
+          "text": "Look at what the sections above ask of you. Five ongoing jobs, every month, while you are pulling wire and managing a crew.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "95554fa47ab6",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "4ce1139f476a",
+          "text": "When the owner runs it alone, it often stalls in the same place. The listing gets claimed, a few service pages go up, then busy season hits and nothing moves for a year.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "ac66d12a094e",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "8eec11734ede",
+          "text": "That is the real case for help. The work is not mysterious. It is constant.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "89d65b94afe7",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "c88555afdfa6",
+          "text": "Here is how we work. A call of about 20 minutes to see whether we fit. If it makes sense, we build the system in 7 to 10 days. Then a launch call to hand it over. No contracts, and simple enough that you actually use it.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "497d1d687f03",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "e3ff0da29335",
+          "text": "We do the same work for other trades. Our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "e7601da23d8e",
+          "text": "HVAC SEO",
+          "marks": [
+            "100ab2653b97"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "1bffe2ade8ca",
+          "text": " and ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "ec06b2992640",
+          "text": "roofing SEO",
+          "marks": [
+            "7fa8ab985d67"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "77655da90cd6",
+          "text": " pages show how it fits each one.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "100ab2653b97",
+          "href": "https://stonesystems.io/trades/hvac-seo"
+        },
+        {
+          "_type": "link",
+          "_key": "7fa8ab985d67",
+          "href": "https://stonesystems.io/trades/roofing-seo"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "5babf1966605",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "285764e5bc22",
+          "text": "For proof, hear it from contractors instead of us. Our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "2d0b8a4b39fc",
+          "text": "results page",
+          "marks": [
+            "7aabde32de18"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "82318cfac204",
+          "text": " has real clients on video. Watch a few, then ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "c6381f72590a",
+          "text": "book a call",
+          "marks": [
+            "77821f8a4f69"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "f999748d6f61",
+          "text": " if it is worth your time.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "7aabde32de18",
+          "href": "https://stonesystems.io/results"
+        },
+        {
+          "_type": "link",
+          "_key": "77821f8a4f69",
+          "href": "https://stonesystems.io/contact"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "51bfc70d2a92",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "6de30f8b9b03",
+          "text": "FAQ",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "f70d31450932",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "f3abc14f2a4d",
+          "text": "What is electrician SEO?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "0cc03f679c80",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b2706d2a1dd6",
+          "text": "It is the work of making your electrical company visible in local search results and the Google map pack for the services you sell in the towns you cover. In practice that means service and town pages on your site, an accurate Google Business Profile, steady reviews, clean technical health, and consistent listings elsewhere.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "212e446eaba6",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "abb2f7694e39",
+          "text": "How long does electrician SEO take to show results?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "998ab783c6f2",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "757923d4042e",
+          "text": "It depends on where you start, and anyone giving you a week count is guessing. What moves the timeline: the condition of your current site, how many services and towns you are targeting, whether your Google listing is accurate and verified, how steadily reviews come in, and how much local competition you face. One town with two established competitors behaves nothing like a metro with forty. The work builds over months, with narrow searches usually improving before broad ones.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "5eb123e1e836",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "3ca5945b3137",
+          "text": "How much does SEO cost for electricians?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "ad79af184d48",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "9b188e7c5a3b",
+          "text": "Scope drives cost, so a number quoted before anyone looks at your situation is not a real number. What changes scope: how many service pages you need, how many towns you want to rank in, whether your existing site can be optimized or needs rebuilding, and how much cleanup your listing and review flow require. Six services in three towns is a different project than fifteen services across a metro. We go through the specifics on the call.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "0038588ebc36",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "477b7524e7b0",
+          "text": "Do electricians need a separate page for every city?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "40ef3697b4f3",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "5fee2d800c50",
+          "text": "You need a page for every city you genuinely want to rank in, and each one has to describe real work in that city. Different jobs, different photos, different permit notes. Pages that only swap the town name are thin doorway pages under Google's spam policies and tend not to hold position.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "790c1aad8d8e",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "b2e8e522fbcf",
+          "text": "What keywords should electricians target first?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "187bd0e6a665",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "f3ae84cc86d7",
+          "text": "Start with the services that carry your best margin, paired with the towns you already drive to. Panel upgrades, rewires, charger installs and generator work are usually ahead of low-ticket searches. Emergency terms are worth a page of their own because that traffic converts on the call, not on the read.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "7cec21682852",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "cc81ecdb0567",
+          "text": "Can I do electrician SEO myself?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "69d140345303",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "e28bcd151d2d",
+          "text": "Yes, and you can get the first steps done yourself. Claiming the listing, fixing the phone number everywhere, writing a few service pages. The part that breaks is the monthly rhythm: new pages, review flow, site health checks, watching which pages are close to ranking. If busy season takes that over, the work stops.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "a147d3d0f034",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "dc916ebb9bf0",
+          "text": "Do Google Ads work for electricians?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "ac8ab8921fa0",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "ff6af6c24ef4",
+          "text": "Yes, with a catch. Paid search buys position immediately and stops the moment the budget does, which makes it useful for emergency work and new service areas. Organic rankings take longer to earn but keep producing after the spend ends. You can run both and weight them by season.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "ed2b38ea16ce",
+      "style": "h3",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "e94e644ded25",
+          "text": "How do I get my electrical business to show up on Google Maps?",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "aeb13c74c2b0",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "40cd58c328db",
+          "text": "Work the sequence. Claim and verify the listing, set the correct primary category, add every service, set the service area the way you actually run, upload real job photos, keep reviews coming in, and match the name, address and phone on your website to the listing exactly. One limit to understand: distance from the searcher is one of the factors Google names, so no single listing ranks evenly across a whole metro. Town pages on your site are how you reach past that radius.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "30508b3d6be2",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "07a4b4297e97",
+          "text": "Stone Systems builds ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "2a56d76233ee",
+          "text": "marketing and automation systems for contractors",
+          "marks": [
+            "c7741737c345"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "076ca4f944a8",
+          "text": ", including the ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "c3f9fa85df4f",
+          "text": "trades",
+          "marks": [
+            "fc9a5d3b6c03"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "9972347fbcc5",
+          "text": " that live and die by local search. Questions about your own setup go through our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "bee38f5da0d5",
+          "text": "contact page",
+          "marks": [
+            "31e53431e4f7"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "b20b241599b8",
+          "text": ".",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "c7741737c345",
+          "href": "https://stonesystems.io/"
+        },
+        {
+          "_type": "link",
+          "_key": "fc9a5d3b6c03",
+          "href": "https://stonesystems.io/trades"
+        },
+        {
+          "_type": "link",
+          "_key": "31e53431e4f7",
+          "href": "https://stonesystems.io/contact"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is electrician SEO?",
+      "answer": "It is the work of making your electrical company visible in local search results and the Google map pack for the services you sell in the towns you cover. In practice that means service and town pages on your site, an accurate Google Business Profile, steady reviews, clean technical health, and consistent listings elsewhere."
+    },
+    {
+      "question": "How long does electrician SEO take to show results?",
+      "answer": "It depends on where you start, and anyone giving you a week count is guessing. What moves the timeline: the condition of your current site, how many services and towns you are targeting, whether your Google listing is accurate and verified, how steadily reviews come in, and how much local competition you face. One town with two established competitors behaves nothing like a metro with forty. The work builds over months, with narrow searches usually improving before broad ones."
+    },
+    {
+      "question": "How much does SEO cost for electricians?",
+      "answer": "Scope drives cost, so a number quoted before anyone looks at your situation is not a real number. What changes scope: how many service pages you need, how many towns you want to rank in, whether your existing site can be optimized or needs rebuilding, and how much cleanup your listing and review flow require. Six services in three towns is a different project than fifteen services across a metro. We go through the specifics on the call."
+    },
+    {
+      "question": "Do electricians need a separate page for every city?",
+      "answer": "You need a page for every city you genuinely want to rank in, and each one has to describe real work in that city. Different jobs, different photos, different permit notes. Pages that only swap the town name are thin doorway pages under Google's spam policies and tend not to hold position."
+    },
+    {
+      "question": "What keywords should electricians target first?",
+      "answer": "Start with the services that carry your best margin, paired with the towns you already drive to. Panel upgrades, rewires, charger installs and generator work are usually ahead of low-ticket searches. Emergency terms are worth a page of their own because that traffic converts on the call, not on the read."
+    },
+    {
+      "question": "Can I do electrician SEO myself?",
+      "answer": "Yes, and you can get the first steps done yourself. Claiming the listing, fixing the phone number everywhere, writing a few service pages. The part that breaks is the monthly rhythm: new pages, review flow, site health checks, watching which pages are close to ranking. If busy season takes that over, the work stops."
+    },
+    {
+      "question": "Do Google Ads work for electricians?",
+      "answer": "Yes, with a catch. Paid search buys position immediately and stops the moment the budget does, which makes it useful for emergency work and new service areas. Organic rankings take longer to earn but keep producing after the spend ends. You can run both and weight them by season."
+    },
+    {
+      "question": "How do I get my electrical business to show up on Google Maps?",
+      "answer": "Work the sequence. Claim and verify the listing, set the correct primary category, add every service, set the service area the way you actually run, upload real job photos, keep reviews coming in, and match the name, address and phone on your website to the listing exactly. One limit to understand: distance from the searcher is one of the factors Google names, so no single listing ranks evenly across a whole metro. Town pages on your site are how you reach past that radius."
+    }
+  ]
+}
