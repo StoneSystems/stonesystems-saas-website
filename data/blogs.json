@@ -85,6 +85,20 @@
     "category": "Press",
     "author": "Kelly Coffey-Behrens",
     "date": "2026-01-03",
+    "featured": false,
+    "hideFromPress": true
+  },
+  {
+    "id": "10",
+    "slug": "kai-stone-temptation-island-relationship-update",
+    "title": "Kai Stone Reveals a Relationship Update After Temptation Island",
+    "excerpt": "Reality Shrine exclusive on the relationship that started before filming.",
+    "imageUrl": "https://cdn.realitytvshrine.com/uploads/2026/04/Celines-featured-images-1146.png",
+    "externalUrl": "https://thetab.com/realityshrine/2026/04/10/exclusive-temptation-islands-kai-reveals-a-huge-relationship-update-after-the-show/",
+    "source": "The Tab",
+    "category": "Press",
+    "author": "Celine Byford",
+    "date": "2026-04-10",
     "featured": false
   },
   {
