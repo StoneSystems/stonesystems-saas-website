@@ -16,6 +16,8 @@ export interface BlogPost {
   category: string;
   date: string;
   featured: boolean;
+  /** Keeps the article live at /press/[slug] but leaves it off the /press listing. */
+  hideFromPress?: boolean;
   imageStyle?: {
     objectFit?: 'cover' | 'contain' | 'fill' | 'none';
     objectPosition?: string;

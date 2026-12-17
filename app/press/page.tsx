@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function PressPage() {
-  const allPosts = blogs as BlogPost[];
+  const allPosts = (blogs as BlogPost[]).filter((post) => !post.hideFromPress);
 
   return (
     <div className={classes.page}>
