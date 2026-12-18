@@ -1,9 +1,10 @@
 import { Title, Container, Text } from '@mantine/core';
 import classes from './TermsPage.module.css';
 import { getPolicyReviewInfo } from '@/lib/policyReview';
+import { bookingUrl } from '@/lib/site';
 
 export function TermsPage() {
-  const review = getPolicyReviewInfo('2026-10-19');
+  const review = getPolicyReviewInfo('2026-12-18');
 
   return (
     <div className={classes.outer}>
@@ -91,23 +92,23 @@ export function TermsPage() {
           <Title order={2} className={classes.secondaryTitle}>
             4. Subscription Plans and Pricing
           </Title>
-          <Text className={classes.text}>We currently offer the following plans:</Text>
-          <ul className={classes.list}>
-            <li className={classes.listItem}>
-              <strong>$297/month</strong> — fully built website, access to the Stone Systems
-              Platform (web and mobile app), a business phone number for texting and calling, CRM
-              access, automations, remarketing, and customer review tools.
-            </li>
-            <li className={classes.listItem}>
-              <strong>$750/month</strong> — all features of the $297 plan, plus full management and
-              optimization of Google Local Service Ads.
-            </li>
-          </ul>
           <Text className={classes.text}>
-            Subscriptions are available <strong>month-to-month</strong> or as a{' '}
-            <strong>prepaid 3-month commitment</strong>. The 3-month commitment includes a
-            complimentary Google Business Profile (GBP) optimization (valued at $400), provided as a
-            one-time service at the start of the term.
+            Our core plan starts at <strong>$891 for a prepaid 12-week term</strong> (one quarter).
+            It includes a fully built website, access to the Stone Systems Platform (web and mobile
+            app), a business phone number for texting and calling, CRM access, automations,
+            remarketing, and customer review tools. A 12-week term is the shortest commitment
+            available to new customers.
+          </Text>
+          <Text className={classes.text}>
+            We also offer additional products and services, such as Local SEO and management of
+            Google Local Service Ads, that can be added to your plan. Pricing for these depends on
+            your business and the term you choose.{' '}
+            <a href={bookingUrl('terms-pricing')}>Book a call with our team</a> to learn more.
+          </Text>
+          <Text className={classes.text}>
+            The plan, price, and term that apply to you are the ones shown in your order or at
+            checkout. Your initial term includes a complimentary Google Business Profile (GBP)
+            optimization, provided as a one-time service at the start of the term.
           </Text>
           <Text className={classes.text}>
             Pricing is subject to change. We will give you at least{' '}
