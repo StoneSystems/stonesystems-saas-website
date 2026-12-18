@@ -107,6 +107,21 @@ export function bodyLinkHref(
   return isUntaggedBookingHref(trimmed) ? taggedBookingUrl(kind, slug, 'body') : trimmed;
 }
 
+/** The extra `rel` words a body link may carry (set by the content engine on client links). */
+const EXTRA_BODY_LINK_RELS = new Set(['sponsored', 'nofollow']);
+
+/**
+ * What a body link adds to its "noopener noreferrer" (every body link opens in a new tab): " sponsored" and/or
+ * " nofollow" when the link's `rel` field asks for it, else nothing. Anything else in the field is ignored.
+ */
+export function bodyLinkRelExtra(rel: string | undefined | null): string {
+  const extra = (rel ?? '')
+    .toLowerCase()
+    .split(/\s+/)
+    .filter((word, i, all) => EXTRA_BODY_LINK_RELS.has(word) && all.indexOf(word) === i);
+  return extra.map((word) => ` ${word}`).join('');
+}
+
 const CONTACT_PATH = '/contact';
 const SITE_HOSTS = new Set(['stonesystems.io', 'www.stonesystems.io']);
 const FUNNEL_HOST = new URL(BASE_BOOKING_URL).hostname;

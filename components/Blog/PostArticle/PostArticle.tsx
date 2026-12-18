@@ -4,7 +4,7 @@ import { Container, Title, Group, Badge, Text } from '@mantine/core';
 import { PortableText } from '@portabletext/react';
 import { IconUser, IconCalendar, IconTarget } from '@tabler/icons-react';
 import { urlFor } from '@/lib/sanity';
-import { bodyLinkHref, PageKind } from '@/lib/site';
+import { bodyLinkHref, bodyLinkRelExtra, PageKind } from '@/lib/site';
 import classes from './PostArticle.module.css';
 
 // Containment for the `fill` hero image lives inline so a late or missing stylesheet
@@ -63,7 +63,7 @@ function portableTextComponents(kind: PageKind, slug: string) {
         <a
           href={bodyLinkHref(value?.href, kind, slug)}
           target="_blank"
-          rel="noopener noreferrer"
+          rel={`noopener noreferrer${bodyLinkRelExtra(value?.rel)}`}
           className={classes.link}
         >
           {children}
