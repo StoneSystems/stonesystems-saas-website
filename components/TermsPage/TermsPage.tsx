@@ -100,15 +100,14 @@ export function TermsPage() {
             available to new customers.
           </Text>
           <Text className={classes.text}>
-            We also offer additional products and services, such as Local SEO and management of
-            Google Local Service Ads, that can be added to your plan. Pricing for these depends on
-            your business and the term you choose.{' '}
+            We also offer additional products and services, such as Local SEO, Google Business
+            Profile (GBP) optimization, and management of Google Local Service Ads, that can be
+            added to your plan. Pricing for these depends on your business and the term you choose.{' '}
             <a href={bookingUrl('terms-pricing')}>Book a call with our team</a> to learn more.
           </Text>
           <Text className={classes.text}>
             The plan, price, and term that apply to you are the ones shown in your order or at
-            checkout. Your initial term includes a complimentary Google Business Profile (GBP)
-            optimization, provided as a one-time service at the start of the term.
+            checkout.
           </Text>
           <Text className={classes.text}>
             Pricing is subject to change. We will give you at least{' '}
