@@ -130,6 +130,18 @@ export const blogPost = {
                     type: 'url',
                     title: 'URL',
                   },
+                  {
+                    // The content engine sets this on client links when they must not pass ranking ("sponsored").
+                    name: 'rel',
+                    type: 'string',
+                    title: 'Link type',
+                    options: {
+                      list: [
+                        { title: 'Sponsored', value: 'sponsored' },
+                        { title: 'No follow', value: 'nofollow' },
+                      ],
+                    },
+                  },
                 ],
               },
             ],

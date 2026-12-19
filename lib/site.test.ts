@@ -1,6 +1,7 @@
 /// <reference types="jest" />
 import {
   bodyLinkHref,
+  bodyLinkRelExtra,
   bookingUrl,
   isUntaggedBookingHref,
   pageBookingUrl,
@@ -126,5 +127,19 @@ describe('bodyLinkHref', () => {
   it('gives an empty or missing href a harmless anchor', () => {
     expect(bodyLinkHref(undefined, 'blog', 'x')).toBe('#');
     expect(bodyLinkHref('   ', 'trades', 'x')).toBe('#');
+  });
+});
+
+describe('bodyLinkRelExtra', () => {
+  it('adds nothing to a plain link', () => {
+    expect(bodyLinkRelExtra(undefined)).toBe('');
+    expect(bodyLinkRelExtra('')).toBe('');
+  });
+  it('adds sponsored or nofollow when the link asks for it', () => {
+    expect(bodyLinkRelExtra('sponsored')).toBe(' sponsored');
+    expect(bodyLinkRelExtra('Nofollow sponsored nofollow')).toBe(' nofollow sponsored');
+  });
+  it('ignores anything else', () => {
+    expect(bodyLinkRelExtra('ugc "><script>')).toBe('');
   });
 });
